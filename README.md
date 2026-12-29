@@ -30,7 +30,9 @@ These small fixtures measure specific behaviors. Performance on unfamiliar websi
 
 The workspace pairs embedding search with an Ollama chat service. I added a lexical fallback for offline retrieval and a CPU option for machines where GPU inference stalls.
 
-[Embedding engine](https://github.com/GOKUL5731/ACOS/blob/main/deep_learning/embedding_engine.py) · [Offline tests](https://github.com/GOKUL5731/ACOS/blob/main/backend/test_offline.py)
+On 12 hand-written paraphrase queries, MiniLM ranked the intended passage first in 12 cases. Token hashing did so in two. I used the same candidate passages for both methods and varied the position of the expected answer.
+
+[Benchmark script](https://github.com/GOKUL5731/ACOS/blob/main/backend/evaluate_retrieval.py) · [Query ranks](https://github.com/GOKUL5731/ACOS/blob/main/backend/retrieval-results.json)
 
 ## More projects
 
