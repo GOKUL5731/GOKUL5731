@@ -1,6 +1,8 @@
-# Gokul
+# M. Gokul
 
 **AI & Machine Learning Engineering** · Python, PyTorch, TypeScript, SQL and C++
+
+[Portfolio](https://gokul-portfolio-2026.s3.eu-north-1.amazonaws.com/index.html) · [Project repositories](https://github.com/GOKUL5731?tab=repositories)
 
 I build applications that turn documents, conversations and form fields into information people can check. I’m interested in retrieval, multilingual NLP and local inference, and I’m looking for AI and machine learning engineering roles.
 
